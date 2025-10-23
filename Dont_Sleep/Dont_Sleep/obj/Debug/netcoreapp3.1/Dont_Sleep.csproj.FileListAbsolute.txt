@@ -1,0 +1,13 @@
+F:\Cuong\Code\Dont_Sleep\Dont_Sleep\bin\Debug\netcoreapp3.1\Dont_Sleep.exe
+F:\Cuong\Code\Dont_Sleep\Dont_Sleep\bin\Debug\netcoreapp3.1\Dont_Sleep.deps.json
+F:\Cuong\Code\Dont_Sleep\Dont_Sleep\bin\Debug\netcoreapp3.1\Dont_Sleep.runtimeconfig.json
+F:\Cuong\Code\Dont_Sleep\Dont_Sleep\bin\Debug\netcoreapp3.1\Dont_Sleep.runtimeconfig.dev.json
+F:\Cuong\Code\Dont_Sleep\Dont_Sleep\bin\Debug\netcoreapp3.1\Dont_Sleep.dll
+F:\Cuong\Code\Dont_Sleep\Dont_Sleep\bin\Debug\netcoreapp3.1\Dont_Sleep.pdb
+F:\Cuong\Code\Dont_Sleep\Dont_Sleep\obj\Debug\netcoreapp3.1\Dont_Sleep.csproj.AssemblyReference.cache
+F:\Cuong\Code\Dont_Sleep\Dont_Sleep\obj\Debug\netcoreapp3.1\Dont_Sleep.AssemblyInfoInputs.cache
+F:\Cuong\Code\Dont_Sleep\Dont_Sleep\obj\Debug\netcoreapp3.1\Dont_Sleep.AssemblyInfo.cs
+F:\Cuong\Code\Dont_Sleep\Dont_Sleep\obj\Debug\netcoreapp3.1\Dont_Sleep.csproj.CoreCompileInputs.cache
+F:\Cuong\Code\Dont_Sleep\Dont_Sleep\obj\Debug\netcoreapp3.1\Dont_Sleep.dll
+F:\Cuong\Code\Dont_Sleep\Dont_Sleep\obj\Debug\netcoreapp3.1\Dont_Sleep.pdb
+F:\Cuong\Code\Dont_Sleep\Dont_Sleep\obj\Debug\netcoreapp3.1\Dont_Sleep.genruntimeconfig.cache

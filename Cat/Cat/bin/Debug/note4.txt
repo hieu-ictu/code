@@ -1,0 +1,6 @@
+﻿10
+Red
+Blue
+Green
+Yellow
+Purple 4

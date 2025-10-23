@@ -1,0 +1,6 @@
+﻿10
+Table
+Chair
+Window
+Door
+Bed 5

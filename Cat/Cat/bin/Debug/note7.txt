@@ -1,0 +1,6 @@
+﻿10
+Book
+Pen
+Notebook
+Paper
+Eraser 7

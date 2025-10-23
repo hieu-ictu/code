@@ -1,0 +1,10 @@
+F:\Cuong\Code\Cat\Cat\bin\Debug\Cat.exe.config
+F:\Cuong\Code\Cat\Cat\bin\Debug\Cat.exe
+F:\Cuong\Code\Cat\Cat\bin\Debug\Cat.pdb
+F:\Cuong\Code\Cat\Cat\obj\Debug\Cat.csproj.AssemblyReference.cache
+F:\Cuong\Code\Cat\Cat\obj\Debug\Cat.Form1.resources
+F:\Cuong\Code\Cat\Cat\obj\Debug\Cat.Properties.Resources.resources
+F:\Cuong\Code\Cat\Cat\obj\Debug\Cat.csproj.GenerateResource.cache
+F:\Cuong\Code\Cat\Cat\obj\Debug\Cat.csproj.CoreCompileInputs.cache
+F:\Cuong\Code\Cat\Cat\obj\Debug\Cat.exe
+F:\Cuong\Code\Cat\Cat\obj\Debug\Cat.pdb

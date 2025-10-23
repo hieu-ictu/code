@@ -1,0 +1,6 @@
+﻿10
+Water
+Coffee
+Tea
+Juice
+Milk 6

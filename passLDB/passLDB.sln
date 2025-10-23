@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31424.327
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "passLDB", "passLDB\passLDB.csproj", "{2C221682-263E-4FC3-9894-76A3886921ED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2C221682-263E-4FC3-9894-76A3886921ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2C221682-263E-4FC3-9894-76A3886921ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2C221682-263E-4FC3-9894-76A3886921ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2C221682-263E-4FC3-9894-76A3886921ED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D689779B-4ECB-4ADF-9071-0531D68C7619}
+	EndGlobalSection
+EndGlobal

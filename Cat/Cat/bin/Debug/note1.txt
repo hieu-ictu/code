@@ -1,0 +1,6 @@
+﻿10
+Hello World!
+Xin chào, mình là chú mèo 🐱
+测试中文是否显示正常
+Hãy uống đủ nước 💧
+A B C 1

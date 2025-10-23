@@ -1,0 +1,9 @@
+F:\Cuong\Code\Dont_Sleep_V2\Dont_Sleep_V2\bin\Debug\Dont_Sleep_V2.exe.config
+F:\Cuong\Code\Dont_Sleep_V2\Dont_Sleep_V2\bin\Debug\Dont_Sleep_V2.exe
+F:\Cuong\Code\Dont_Sleep_V2\Dont_Sleep_V2\bin\Debug\Dont_Sleep_V2.pdb
+F:\Cuong\Code\Dont_Sleep_V2\Dont_Sleep_V2\obj\Debug\Dont_Sleep_V2.csproj.AssemblyReference.cache
+F:\Cuong\Code\Dont_Sleep_V2\Dont_Sleep_V2\obj\Debug\Dont_Sleep_V2.Properties.Resources.resources
+F:\Cuong\Code\Dont_Sleep_V2\Dont_Sleep_V2\obj\Debug\Dont_Sleep_V2.csproj.GenerateResource.cache
+F:\Cuong\Code\Dont_Sleep_V2\Dont_Sleep_V2\obj\Debug\Dont_Sleep_V2.csproj.CoreCompileInputs.cache
+F:\Cuong\Code\Dont_Sleep_V2\Dont_Sleep_V2\obj\Debug\Dont_Sleep_V2.exe
+F:\Cuong\Code\Dont_Sleep_V2\Dont_Sleep_V2\obj\Debug\Dont_Sleep_V2.pdb

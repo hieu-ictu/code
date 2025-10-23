@@ -1,0 +1,6 @@
+﻿10
+Car
+Bus
+Train
+Bicycle
+Airplane 3

@@ -1,0 +1,12 @@
+C:\Users\V1013895\source\repos\passLDB\passLDB\bin\Debug\passLDB.exe.config
+C:\Users\V1013895\source\repos\passLDB\passLDB\bin\Debug\passLDB.exe
+C:\Users\V1013895\source\repos\passLDB\passLDB\bin\Debug\passLDB.pdb
+C:\Users\V1013895\source\repos\passLDB\passLDB\bin\Debug\Oracle.ManagedDataAccess.dll
+C:\Users\V1013895\source\repos\passLDB\passLDB\obj\Debug\passLDB.csproj.AssemblyReference.cache
+C:\Users\V1013895\source\repos\passLDB\passLDB\obj\Debug\passLDB.Form1.resources
+C:\Users\V1013895\source\repos\passLDB\passLDB\obj\Debug\passLDB.Properties.Resources.resources
+C:\Users\V1013895\source\repos\passLDB\passLDB\obj\Debug\passLDB.csproj.GenerateResource.cache
+C:\Users\V1013895\source\repos\passLDB\passLDB\obj\Debug\passLDB.csproj.CoreCompileInputs.cache
+C:\Users\V1013895\source\repos\passLDB\passLDB\obj\Debug\passLDB.csproj.CopyComplete
+C:\Users\V1013895\source\repos\passLDB\passLDB\obj\Debug\passLDB.exe
+C:\Users\V1013895\source\repos\passLDB\passLDB\obj\Debug\passLDB.pdb
